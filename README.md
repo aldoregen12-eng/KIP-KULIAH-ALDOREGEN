@@ -1,2 +1,3 @@
-# KIP-KULIAH-ALDOREGEN
-Aplikasi web sistem pendukung keputusan KIP Kuliah berbasis Fuzzy decision support system dengan database relasional real-time dan 4 portal antar muka khusus.
+# SPK KIP Kuliah Universitas Lembah Dempo (Metode FDSS)
+
+Aplikasi Web Sistem Pendukung Keputusan KIP Kuliah berbasis Fuzzy Decision Support System dengan Database Relasional Real-Time dan 4 Portal Antarmuka Khusus.
